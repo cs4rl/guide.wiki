@@ -104,7 +104,7 @@ Section editors are:
 3.  Guidelines for Citizen Science programme development in libraries – Paul
     Ayris, University College London
 
-4.  Citizen Science Skilling for Staff, Researchers, and the Public – Jitka Stilund Hansen, DTU Library, Technical University of Denmark, ORCID iD: [0000-0002-5888-1221](https://orcid.org/0000-0002-5888-1221) e-mail: jstha@dtu.dk
+4.  Citizen Science Skilling for Staff, Researchers, and the Public – Jitka Stilund Hansen, Technical University of Denmark, ORCID iD: [0000-0002-5888-1221](https://orcid.org/0000-0002-5888-1221) e-mail: jstha@dtu.dk
 
 **Contributor:** A contributor would provide one or two articles in agreement
 with section editors following the templates and style sheet of the guide.
@@ -232,7 +232,7 @@ We would encourage contributors to do the following:
     Worthington (<simon.worthington@tib.eu>) or Thomas Kaarsted
     (<thk@bib.sdu.dk>).
     
-1. Author and editor profiles. ORCID ORCID iD: followed by 16 digit number and not URL as commonly used. No full stop or comma after ORCID iD or e-mail as to not interfere with both. Link to both and make links active in Gdoc. See example: Section editor Jitka Stilund Hansen, DTU Library, Technical University of Denmark, ORCID iD: [0000-0002-5888-1221](https://orcid.org/0000-0002-5888-1221) e-mail: jstha@dtu.dk    
+1. Author and editor profiles. ORCID ORCID iD: followed by 16 digit number and not URL as commonly used. No full stop or comma after ORCID iD or e-mail as to not interfere with both. Link to both and make links active in Gdoc. See example: Section editor Jitka Stilund Hansen, Technical University of Denmark, ORCID iD: [0000-0002-5888-1221](https://orcid.org/0000-0002-5888-1221) e-mail: jstha@dtu.dk NB: Titles such as Dr., Prof. can be used in the profile as well as pronouns if the contributor chooses it. Titles and pronouns should not be used for names in the Table of Contents for space reasons, but can be used in a list of contributors, which will be added for all sections and full book. ORCID request a different style for ORCID IDs but the editor thinks these are ugly and unclear. https://info.orcid.org/brand-guidelines/#print-publications
 
 1. Refer to sections numbers as Section #1 or Section #2.
 
